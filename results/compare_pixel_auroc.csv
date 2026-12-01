@@ -1,0 +1,19 @@
+category,ae_baseline,padim_r18,patchcore_wr50
+bottle,86.31,98.09,98.63
+cable,63.9,95.15,98.55
+capsule,95.04,98.34,98.84
+carpet,97.05,98.69,98.95
+grid,92.9,92.77,98.6
+hazelnut,95.46,97.38,98.64
+leather,90.37,99.13,99.27
+metal_nut,62.22,96.99,98.56
+pill,96.36,94.73,97.55
+screw,96.57,97.32,99.3
+tile,74.65,90.44,95.91
+toothbrush,98.0,98.53,98.69
+transistor,72.57,96.99,96.06
+wood,86.16,93.45,95.11
+zipper,94.61,98.06,98.8
+mean textures,88.23,94.9,97.57
+mean objects,86.1,97.16,98.36
+mean all,86.81,96.4,98.1

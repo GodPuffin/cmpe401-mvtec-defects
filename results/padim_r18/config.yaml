@@ -1,0 +1,15 @@
+method: padim
+backbone: resnet18
+layers:
+- layer1
+- layer2
+- layer3
+n_features: 100
+epsilon: 0.01
+blur_sigma: 4
+image_size: 256
+crop_size: 224
+num_train: null
+batch_size: 8
+workers: 4
+seed: 0

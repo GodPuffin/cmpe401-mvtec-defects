@@ -1,0 +1,17 @@
+method: patchcore
+backbone: wide_resnet50_2
+layers:
+- layer2
+- layer3
+patch_size: 3
+embed_dim: 1024
+coreset_ratio: 1.0
+projection_dim: 128
+num_neighbors: 9
+blur_sigma: 4
+image_size: 256
+crop_size: 224
+num_train: null
+batch_size: 8
+workers: 4
+seed: 0
